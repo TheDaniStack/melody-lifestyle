@@ -7,6 +7,7 @@
     <!-- ==================== PAGE METADATA ==================== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
 
     <meta name="description" content="Contact Melody Lifestyle and Support Services Limited for home services, personal assistance, and childcare enquiries.">
 
@@ -16,32 +17,64 @@
 
 <body id="top">
 
-    <!-- ==================== HEADER AND NAVIGATION ==================== -->
+    <!-- ==================== HEADER ==================== -->
     <header>
-
-        <div class="logo">
-            <a href="index.html">
-                <img src="images/logo.jpg" alt="Melody Lifestyle and Support Services Limited logo">
-            </a>
-        </div>
 
         <nav aria-label="Main navigation">
 
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="services.html">Our Services</a></li>
-                <li><a href="jobs.html">Job Offers</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+            <!-- Company Logo and Name -->
+            <div class="logo">
 
-            <a href="#contact-details" class="request-btn">
-                Request a Service
-            </a>
+                <a href="index.html">
+
+                    <img src="images/logo.jpg"
+                         alt="Melody Lifestyle and Support Services Limited logo">
+
+                </a>
+
+                <p>Melody Lifestyle and Support Services Limited</p>
+
+            </div>
+
+
+            <!-- Mobile Navigation Button -->
+            <button
+                type="button"
+                class="nav-toggle"
+                aria-expanded="false"
+                aria-controls="main-nav-links"
+            >
+                Menu
+            </button>
+
+
+            <!-- Main Navigation Links -->
+            <div class="nav-links" id="main-nav-links">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="services.html">Our Services</a>
+
+                <a href="jobs.html">Job Offers</a>
+
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <!-- Main Call to Action -->
+            <div class="nav-cta">
+
+                <a href="#contact-details">Request a Service</a>
+
+            </div>
 
         </nav>
 
     </header>
+    <!-- ==================== END HEADER ==================== -->
 
 
     <!-- ==================== MAIN CONTENT ==================== -->
@@ -59,6 +92,7 @@
             </p>
 
         </section>
+        <!-- ==================== END CONTACT HERO ==================== -->
 
 
         <!-- ==================== CONTACT INTRODUCTION ==================== -->
@@ -74,12 +108,14 @@
             </p>
 
         </section>
+        <!-- ==================== END CONTACT INTRODUCTION ==================== -->
 
 
         <!-- ==================== CONTACT DETAILS ==================== -->
         <section class="contact-details" id="contact-details">
 
             <h2>Our Contact Information</h2>
+
 
             <!-- Phone Contact -->
             <div class="contact-item">
@@ -106,7 +142,9 @@
                     Send us a message on WhatsApp for service enquiries.
                 </p>
 
-                <a href="https://wa.me/2348100411493" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/2348100411493"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     Chat With Us on WhatsApp
                 </a>
 
@@ -129,6 +167,7 @@
             </div>
 
         </section>
+        <!-- ==================== END CONTACT DETAILS ==================== -->
 
 
         <!-- ==================== SERVICE LOCATIONS ==================== -->
@@ -142,13 +181,19 @@
             </p>
 
             <ul>
+
                 <li>Anambra State</li>
+
                 <li>Enugu State</li>
+
                 <li>Imo State</li>
+
                 <li>Asaba, Delta State</li>
+
             </ul>
 
         </section>
+        <!-- ==================== END SERVICE LOCATIONS ==================== -->
 
 
         <!-- ==================== SERVICE ENQUIRY ==================== -->
@@ -162,17 +207,25 @@
                 and we will be happy to discuss your enquiry.
             </p>
 
-            <a href="https://wa.me/2348100411493" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/2348100411493"
+               target="_blank"
+               rel="noopener noreferrer">
                 Make an Enquiry
             </a>
 
         </section>
+        <!-- ==================== END SERVICE ENQUIRY ==================== -->
 
     </main>
+    <!-- ==================== END MAIN CONTENT ==================== -->
 
 
     <!-- ==================== FOOTER ==================== -->
-    <footer>
+    <footer class="site-footer">
+
+        <h2>Melody Lifestyle and Support Services Limited</h2>
+
+        <p>Your wellbeing is our priority.</p>
 
         <p>
             &copy; <span id="year"></span>
@@ -180,12 +233,29 @@
             All rights reserved.
         </p>
 
-        <p>Your wellbeing is our priority.</p>
+        <!-- Footer Navigation Links -->
+        <div class="footer-links">
 
-        <a href="#top">Back to Top</a>
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="services.html">Our Services</a>
+
+            <a href="jobs.html">Job Offers</a>
+
+            <a href="contact.html">Contact Us</a>
+
+            <a href="#top">Back to Top</a>
+
+        </div>
 
     </footer>
+    <!-- ==================== END FOOTER ==================== -->
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="js/script.js"></script>
 
 </body>
-<script src="js/script.js"></script>
 </html>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,6 +6,7 @@
     <!-- ==================== PAGE METADATA ==================== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
 
     <meta name="description" content="Explore career opportunities with Melody Lifestyle and Support Services Limited. Discover roles in childcare, housekeeping, personal assistance, and home support.">
 
@@ -22,17 +22,27 @@
         <nav aria-label="Main navigation">
 
             <!-- Company Logo and Name -->
-            <div>
+            <div class="logo">
 
-                <img src="images/logo.jpg"
-                     alt="Melody Lifestyle and Support Services Limited Logo">
+                <a href="index.html">
+                    <img src="images/logo.jpg"
+                         alt="Melody Lifestyle and Support Services Limited logo">
+                </a>
 
-                <h1>Melody Lifestyle and Support Services Limited</h1>
+                <p>Melody Lifestyle and Support Services Limited</p>
 
             </div>
 
+            <!-- Mobile Navigation Button -->
+            <button type="button"
+                    class="nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="main-nav-links">
+                Menu
+            </button>
+
             <!-- Main Navigation Links -->
-            <div>
+            <div class="nav-links" id="main-nav-links">
 
                 <a href="index.html">Home</a>
                 <a href="about.html">About Us</a>
@@ -43,7 +53,7 @@
             </div>
 
             <!-- Main Call to Action -->
-            <div>
+            <div class="nav-cta">
 
                 <a href="contact.html">Request a Service</a>
 
@@ -63,7 +73,7 @@
 
             <div class="jobs-hero-content">
 
-                <h2>Career Opportunities at Melody</h2>
+                <h1>Career Opportunities at Melody</h1>
 
                 <p>
                     Are you passionate about helping others and making a
@@ -301,7 +311,9 @@
     </footer>
     <!-- ==================== END FOOTER ==================== -->
 
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="js/script.js"></script>
+
 </body>
-<script src="js/script.js"></script>
 
 </html>
