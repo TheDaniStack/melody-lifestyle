@@ -1866,3 +1866,8 @@ section > p {
     color: var(--white);
     text-decoration: underline;
 }
+.brand-name{
+    color: #10B9E8;
+    font-weight: 800;
+    font-size: 1.4em;
+}
