@@ -81,10 +81,15 @@ header nav {
     object-fit: contain;
 }
 
-.logo p {
+.logo .company-name {
     font-size: 15px;
     font-weight: 700;
     color: var(--navy-blue);
+}
+.logo .brand-name {
+    font-size: 1.4em;
+    font-weight: 900;
+    color: var(--cyan-blue);
 }
 
 /* NAVIGATION LINKS */
@@ -1865,9 +1870,4 @@ section > p {
 .developer-credit a:hover {
     color: var(--white);
     text-decoration: underline;
-}
-.brand-name{
-    color: #10B9E8;
-    font-weight: 800;
-    font-size: 1.4em;
 }
